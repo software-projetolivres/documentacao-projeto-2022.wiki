@@ -6,6 +6,7 @@
 - **[Documentação Técnica](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica)**
     - [Configurando o ambiente](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Configurando-o-ambiente)
 - **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
+    - **[Estrutura Analítica do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---EAP)**
     - **[Requisitos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Escopo)**
         - [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
         - [Requisitos Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-Funcionais)
