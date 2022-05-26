@@ -1,2 +1,2 @@
 - [Home](https://github.com/software-projetolivres/documenta-o-papyrus/wiki)
-- [Requisitos] (https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Escopo)
+- [Requisitos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Escopo)
