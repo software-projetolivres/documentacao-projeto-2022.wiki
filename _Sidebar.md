@@ -7,3 +7,4 @@
     - [Requisitos Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-Funcionais)
     - [Requisitos Não Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
 - **[Documentos Adicionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documentos-Adicionais)**
+    - [Logo 3D](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Logo-3D)
