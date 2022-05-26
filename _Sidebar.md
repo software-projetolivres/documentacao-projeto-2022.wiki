@@ -1,5 +1,5 @@
 - [Home](https://github.com/software-projetolivres/documenta-o-papyrus/wiki)
-- [Arquitetura](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Arquitetura)
+- **[Arquitetura](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Arquitetura)**
     - [Diagrama de Caso de Uso](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Diagrama-de-Caso-de-Uso)
     - [Diagrama de Classe](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Diagrama-de-Classe)
     - [Diagrama de Componentes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Diagrama-de-Componentes)
