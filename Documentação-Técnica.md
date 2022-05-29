@@ -1,1 +1,1 @@
-Aqui encontram-se as documentações técnicas referente ao projeto
+Aqui encontra-se a documentação técnica referente à solução criada para a gestão das entregas dos ecobikers, tais como configuração do ambiente.
