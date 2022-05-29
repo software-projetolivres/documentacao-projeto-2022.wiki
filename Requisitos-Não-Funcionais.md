@@ -26,6 +26,6 @@ Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign
 
 - **[RNF008]** A aplicação deverá estar implantada na plataforma Heroku. _(Essencial)_
 
-- **[RNF09]** A persistência dos dados deverá ocorrer através do SGBD (Sistema Gerenciador de Banco de Dados) PostgreSQL. _(Essencial)_
+- **[RNF009]** A persistência dos dados deverá ocorrer através do SGBD (Sistema Gerenciador de Banco de Dados) PostgreSQL. _(Essencial)_
 
 - **[RNF010]** O sistema, por motivos de LGPD e Segurança da Informação, deverá restringir as informações pessoais entre os ecobikers. _(Essencial)_
