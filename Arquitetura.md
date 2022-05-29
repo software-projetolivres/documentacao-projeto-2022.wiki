@@ -1,4 +1,4 @@
-# O que é arquitetura de software?
+## O que é arquitetura de software?
 
 ![Arquitetura](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/arquitetura.png)
 
