@@ -11,4 +11,4 @@ Toda a funcionalidade das ferramentas e da plataforma como os processos de inter
 # O que são requisitos de software?
 
 A especificação de requisitos de software é um aspecto que define o que sistema proposto deve fazer ou uma restrição no desenvolvimento do sistema. O conjunto dos requisitos como um todo representa um acordo negociado entre todas as partes interessadas no sistema.
-Fonte(s): [Introdução a Requisitos de Software](https://www.devmedia.com.br/introducao-a-requisitos-de-software/29580)
+_Fonte(s): [Introdução a Requisitos de Software](https://www.devmedia.com.br/introducao-a-requisitos-de-software/29580)_.
