@@ -6,7 +6,7 @@ Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign
 
 # Requisitos Funcionais do Projeto
 
-**_Obs._: atente-se aos Termos e Abreviações conforme documentado na página [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es).
+**Obs.**: atente-se aos Termos e Abreviações conforme documentado na página [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es).
 
 - **[RF001]** Em cada entrega devem conter os dados: comunidade, nome do cliente, telefone, endereço e valor da entrega. _(Importante)_
 
