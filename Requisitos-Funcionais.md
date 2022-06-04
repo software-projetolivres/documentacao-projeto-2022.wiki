@@ -43,3 +43,5 @@ Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign
 - **[RF017]** Após o cadastro primário do ecobiker deve haver uma validação feita através do e-mail do responsável pela ativação do usuário, para que o ecobiker tenha acesso às entregas e ao sistema. _(Essencial)_
 
 - **[RF018]** A validação do cadastro do ecobiker deve ser feita em até 2 horas após o cadastramento. _(Essencial)_
+
+- **[RF019]** As entregas apenas ocorrem às terças-feiras e sábados. _(Essencial)_
