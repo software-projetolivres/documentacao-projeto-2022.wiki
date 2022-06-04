@@ -8,7 +8,7 @@ Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign
 
 # Requisitos Não Funcionais do Projeto
 
-**_Obs.: atente-se aos Termos e Abreviações conforme documentado na página [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es).
+**Obs.**: atente-se aos Termos e Abreviações conforme documentado na página [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es).
 
 - **[RNF001]** O sistema deve ser atualizado quando necessário para correção de erros. _(Essencial)_
 
