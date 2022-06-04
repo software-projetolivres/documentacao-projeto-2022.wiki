@@ -5,4 +5,4 @@ _Fonte: [EAP (Estrutura Analítica do Projeto)](https://artia.com/blog/como-faze
 
 Segue-se abaixo o modelo de Estrutura Analítica do Projeto (EAP) realizado para a documentação do projeto:
 
-![EAP](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/eap.png)
+![EAP](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/eap.png)
