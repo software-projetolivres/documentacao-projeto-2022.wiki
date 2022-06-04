@@ -1,6 +1,6 @@
 Abaixo seguem-se as imagens do objeto 3D (cubo) rotacionando com a logotipo do Projeto Livres.
 
-Segue-se o link do repositório no GitHub: https://github.com/Felps-Oliver/Computacao_Grafica.
+Segue-se o link do repositório no GitHub: **https://github.com/Felps-Oliver/Computacao_Grafica**.
 
 **Imagem 1:**
 
