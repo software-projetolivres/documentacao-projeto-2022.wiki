@@ -3,12 +3,11 @@
 Os Requisitos Não Funcionais referem-se aos critérios que qualificam os requisitos funcionais: estão relacionados a qualidades específicas e restrições que o software deve atender, ou seja, não se referem a funcionalidades em si, mas fazem parte do escopo do produto.
 
 Os Requisitos de Software Não Funcionais por vezes são chamados de atributos de qualidade, o que quer dizer que são uma definição estruturada e categorizada daquilo que é necessário para exprimir que um produto tem qualidade, de acordo com seu contexto específico.
-
-Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign.com.br/blog/requisitos-de-software-funcionais-e-nao-funcionais#:~:text=Requisitos%20Funcionais,o%20sistema%20n%C3%A3o%20deve%20fazer.)
+_Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign.com.br/blog/requisitos-de-software-funcionais-e-nao-funcionais#:~:text=Requisitos%20Funcionais,o%20sistema%20n%C3%A3o%20deve%20fazer.)._
 
 # Requisitos Não Funcionais do Projeto
 
-**Obs.**: atente-se aos Termos e Abreviações conforme documentado na página [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es).
+**Obs.**: atente-se aos Termos e Abreviações conforme documentado na página **[Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)**.
 
 - **[RNF001]** O sistema deve ser atualizado quando necessário para correção de erros. _(Essencial)_
 
