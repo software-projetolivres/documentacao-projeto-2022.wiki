@@ -1,7 +1,5 @@
 O gerenciamento de projetos é um conjunto de práticas utilizadas para fazer o planejamento, execução, monitoramento e controle dos projetos.
 
-Gerenciar projetos de forma eficiente facilita a comunicação e a coordenação da equipe, além de permitir um maior entendimento sobre o mesmo.
-
-_Fonte: [Gerenciamento de Projetos - O que é](https://artia.com/blog/gerenciamento-de-projetos/)._
+Gerenciar projetos de forma eficiente facilita a comunicação e a coordenação da equipe, além de permitir um maior entendimento sobre o mesmo. _Fonte: [Gerenciamento de Projetos - O que é](https://artia.com/blog/gerenciamento-de-projetos/)._
 
 Desta forma, esta aba contempla a documentação direcionada ao projeto em si, e alguns aspectos de sua gestão.
