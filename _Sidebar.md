@@ -16,7 +16,7 @@
 
 - **[Documentação Técnica](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica)**
     - 
-    - [Informações sobre o desenvolvimento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Informa%C3%A7%C3%B5es-sobre-o-desenvolvimento)
+    - [1. Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/1.-Introdu%C3%A7%C3%A3o/_edit)
 
 
 - **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
