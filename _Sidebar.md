@@ -6,7 +6,7 @@
 - **[Documentos Adicionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documentos-Adicionais)**
     - [Logo 3D](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Logo-3D)
 - **[Documentação Técnica](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica)**
-    - [Configurando o ambiente](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Configurando-o-ambiente)
+    - 
 - **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
     - **[EAP: Estrutura Analítica do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/EAP:-Estrutura-Anal%C3%ADtica-do-Projeto)**
     - **[Requisitos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Escopo)**
