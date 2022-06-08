@@ -20,6 +20,7 @@
     - #### [2. Versionamento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/2.-Versionamento)
     - #### [3. Aplicativos no Heroku](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/3.-Aplicativos-no-Heroku)
     - #### [4. Google](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/4.-Google)
+    - #### [5. Configurações Finais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/5.-Configura%C3%A7%C3%B5es-Finais)
 
 
 - **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
