@@ -12,7 +12,7 @@
 
 
 - ## **[Documentação Técnica](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica)**
-    - ### [Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/1.-Introdu%C3%A7%C3%A3o/_edit)
+    - ### [Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/1.-Introdu%C3%A7%C3%A3o)
     - ### [Versionamento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/2.-Versionamento)
     - ### [Aplicativos no Heroku](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/3.-Aplicativos-no-Heroku)
     - ### [Google](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/4.-Google)
