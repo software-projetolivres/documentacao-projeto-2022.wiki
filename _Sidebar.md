@@ -12,11 +12,17 @@
 
 
 - ## **[Documentação Técnica](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica)**
-    - ### [Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/1.-Introdu%C3%A7%C3%A3o)
-    - ### [Versionamento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/2.-Versionamento)
-    - ### [Aplicativos no Heroku](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/3.-Aplicativos-no-Heroku)
-    - ### [Google](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/4.-Google)
-    - ### [Configurações Finais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/5.-Configura%C3%A7%C3%B5es-Finais)
+    - ### [Configurações de ambiente (Desenvolvimento)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Configura%C3%A7%C3%B5es-de-ambiente-de-desenvolvimento)
+      - #### [Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/1.-Introdu%C3%A7%C3%A3o)
+      - #### [Versionamento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/2.-Versionamento)
+      - #### [Aplicativos no Heroku](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/3.-Aplicativos-no-Heroku)
+      - #### [Google](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/4.-Google)
+      - #### [Configurações Finais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/5.-Configura%C3%A7%C3%B5es-Finais)
+    - ### [Configurações Papyrus](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Configura%C3%A7%C3%B5es-de-ambiente-Papyrus)
+      - #### [Introdução](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Introducao-Papyrus)
+      - #### [Versionamento](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Versionamento)
+      - #### [Preparativos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Preparativos)
+      - #### [Papyrus](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Papyrus)
 
 
 - ## **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
