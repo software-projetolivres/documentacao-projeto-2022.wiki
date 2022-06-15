@@ -4,4 +4,4 @@ Esse tipo de diagrama suporta o desenvolvimento com base em componentes no qual 
 
 Segue-se abaixo o diagrama criado:
 
-![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/diagrama%20componentes.png)
+![Diagrama de Componentes](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Diagrama%20de%20Componentes.png)
