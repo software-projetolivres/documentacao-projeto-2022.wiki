@@ -4,3 +4,4 @@ Este tipo de representação é bastante útil no desenvolvimento de sistemas e 
 
 Abaixo segue-se o diagrama criado:
 
+![Diagrama de Classes](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Diagrama%20de%20Classes.png)
