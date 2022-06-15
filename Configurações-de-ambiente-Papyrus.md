@@ -1,0 +1,1 @@
+Este tópico contém a documentação necessária abordando as configurações de uso do software Papyrus para geração dos arquivos de UML.
