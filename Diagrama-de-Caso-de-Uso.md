@@ -2,4 +2,4 @@ Esse diagrama documenta o que o sistema faz do ponto de vista do usuário. Em ou
 
 Abaixo segue-se o diagrama criado:
 
-![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/diagrama%20casos%20de%20uso.png)
+![Diagrama de Caso de Uso](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Diagrama%20de%20Caso%20de%20Uso.png)
