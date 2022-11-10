@@ -31,3 +31,5 @@
         - #### [Requisitos Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-Funcionais)
         - #### [Requisitos Não Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
         - #### [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
+
+- ## **[Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
