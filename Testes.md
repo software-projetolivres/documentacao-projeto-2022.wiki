@@ -1,0 +1,1 @@
+Esta página contém informações referente as instruções e descrições dos tipos e cenários de testes a serem realizados para a segunda etapa da implementação do projeto Livres. Esta etapa consiste na criação de uma aplicação mobile, visando o uso do ecobiker, na seleção, geração e entregas dos pedidos.
