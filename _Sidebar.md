@@ -32,7 +32,7 @@
         - #### [Requisitos Não Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
         - #### [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
 
-- ## **[Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
+- ## **[Gerenciamento de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
     - ### **[Plano de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Plano-de-Testes)**
         - #### **[Funcionalidades](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Funcionalidades)**
     - ### **[Tipos de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Tipos-de-Testes)**
@@ -41,3 +41,4 @@
         - #### **[Testes Widget](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Widget)**
     - ### **[Marcos de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Marcos-de-Teste)**
     - ### **[Ferramentas/Recursos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Ferramentas-Recursos)**
+    - ### **[Sprints de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Sprints-de-Teste)**
