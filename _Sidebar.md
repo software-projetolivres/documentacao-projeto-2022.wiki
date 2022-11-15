@@ -38,3 +38,4 @@
         - #### **[Testes Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Funcionais)**
         - #### **[Testes Unitários](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Unit%C3%A1rios)**
         - #### **[Testes Widget](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Widget)**
+    - ### **[Marcos de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Marcos-de-Teste)**
