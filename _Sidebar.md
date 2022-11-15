@@ -33,3 +33,8 @@
         - #### [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
 
 - ## **[Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
+    - ### **[Plano de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Plano-de-Testes)**
+    - ### **[Tipos de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Tipos-de-Testes)**
+        - #### **[Testes Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Funcionais)**
+        - #### **[Testes Unitários](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Unit%C3%A1rios)**
+        - #### **[Testes Widget](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Widget)**
