@@ -34,6 +34,7 @@
 
 - ## **[Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
     - ### **[Plano de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Plano-de-Testes)**
+        - #### **[Funcionalidades](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Funcionalidades)**
     - ### **[Tipos de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Tipos-de-Testes)**
         - #### **[Testes Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Funcionais)**
         - #### **[Testes Unitários](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Unit%C3%A1rios)**
