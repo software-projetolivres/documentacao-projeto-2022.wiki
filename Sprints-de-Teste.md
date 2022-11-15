@@ -1,0 +1,1 @@
+As Sprints de Teste foram organizadas da seguinte forma:
