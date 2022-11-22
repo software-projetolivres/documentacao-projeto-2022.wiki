@@ -3,3 +3,20 @@ O teste funcional, que também é conhecido como teste “caixa - preta”, são
 Esse tipo de teste reflete a ótica do usuário, o _stakeholder_ interessado em utilizar o programa, sem levar em conta os detalhes de sua construção. Comparado a outros modelos, sua concepção é relativamente simples.
 
 _Fonte: [Testes Funcionais do Software](https://www.devmedia.com.br/testes-funcionais-de-software/23565)_.
+
+Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação encontram-se na pasta "Testes Funcionais". Estes estão divididos em dois arquivos conforme abaixo:
+* **TesteParte1.side**: este arquive _.side_ engloba 6 (seis) testes, sendo eles:
+   * Cadastro E-mail Invalido;
+   * Cadastro Usuario;
+   * Listagem de Entregas - Data do passado;
+   * Listagem de Entregas - Formato da data invalido;
+   * Login Invalido;
+   * Login Valido.
+
+ - **TesteParte2.side**: este arquive _.side_ engloba outros 6 (seis) testes, sendo eles:
+   * Gerar Rotas;
+   * Listagem de Entregas;
+   * Listagem de Entregas Invalidas - Sem Entrega;
+   * Marcar Pedido como Entregue;
+   * Resignar Entregas;
+   * Seleção de Entregas.
