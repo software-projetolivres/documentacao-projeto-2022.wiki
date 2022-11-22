@@ -20,3 +20,5 @@ Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação 
    * Marcar Pedido como Entregue;
    * Resignar Entregas;
    * Seleção de Entregas.
+
+**Observação:** para execução de um arquivo de extensão _.side_, é necessário possuir o Selenium IDE como extensão no navegador. Com a extensão em execução, basta acessar a opção "Open an existing project" e selecionar o arquivo _.side_.
