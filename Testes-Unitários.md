@@ -5,3 +5,12 @@ O verdadeiro propósito do teste unitário é fornecer-lhe feedback quase instan
 _Fonte: [E aí? Como você testa seus códigos?](https://www.devmedia.com.br/e-ai-como-voce-testa-seus-codigos/39478)_.
 
 _Fonte: [O que é teste de unidade?](https://www.digite.com/pt-br/agile/testes-unitarios/)_.
+
+Para o desenvolvimento deste projeto, os testes foram realizados sobre as classes julgadas mais críticas para a aplicação, sendo elas as classes de serviço (_service_):
+ * CadastroUsuarioService;
+ * ConsumidorEntregasService;
+ * DirectionsGoogleApiService;
+ * TokenService;
+ * UsuarioService.
+
+Foi tido como aceitável para os testes unitários a cobertura de mais de 70% do código.
