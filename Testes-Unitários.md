@@ -13,6 +13,6 @@ Para o desenvolvimento deste projeto, os testes foram realizados sobre as classe
  * TokenService;
  * UsuarioService.
 
-Foi tido como aceitável para os testes unitários a cobertura de mais de 70% do código.
+Foi tido como aceitável para os testes unitários a cobertura de mais de 70% de cada classe contemplada acima.
 
 Para realização destes, foi utilizado o framework [JUNIT 5](https://junit.org/junit5/).
