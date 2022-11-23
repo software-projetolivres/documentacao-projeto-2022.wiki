@@ -4,10 +4,17 @@ Para realização dos testes unitários e funcionais, foram utilizadas as seguin
 
 ## Selenium IDE
 
-A Selenium-IDE (Integrated Development Environment) é a ferramenta que permite a geração de casos de teste Selenium. É um plug-in de navegador (podendo ser utilizado no Google Chrome ou no Mozilla Firefox, por exemplo), fácil de usar e é geralmente a maneira mais eficiente de desenvolver casos de teste.
+A realização dos Testes Funcionais da aplicação foram executados através da ferramenta Selenium-IDE (Integrated Development Environment). Esta permite a geração de casos de teste Selenium. É um plug-in de navegador (podendo ser utilizado no Google Chrome ou no Mozilla Firefox, por exemplo), fácil de usar e é geralmente a maneira mais eficiente de desenvolver casos de teste.
 
 Ela também contém um menu de contexto que permite que seleção de um elemento de UI do navegador atualmente exibido na página e, em seguida, seleção de uma lista de comandos Selenium com parâmetros predefinidos de acordo com o contexto do elemento de UI selecionado.
 
 Também é possível, através da gravação de comandos, simplesmente clicar nos elementos e obter os comandos Selenium para teste; além de obter um arquivo com tais comandos.
 
 _Fonte: [Selenium IDE](https://www.selenium.dev/pt-br/documentation/legacy/selenium_ide/)_.
+
+## JUNIT 5
+
+Utilizado dentro da IDE Eclipse, os Testes Unitários foram desenvolvidos através deste Framework. O JUnit 5 é uma nova "versão" do framework de testes para aplicações Java, usado por praticamente todas as aplicações, ao menos aquelas em que a intenção seja a implantação em produção com o mínimo de segurança e resiliência. O JUnit 5, conhecido também JUnit Jupiter teve sua primeira versão estável lançada em 2017.
+
+_Fonte: [JUNIT 5 Tutorial](https://comoprogramarjava.com.br/frameworks/junit/junit-5-tutorial/#:~:text=JUnit%205%20%C3%A9%20a%20estrutura,%2C%20principalmente%2C%20em%20express%C3%B5es%20lambda%20.)_.
+_Fonte: [JUNIT 5: o novo que não é novo - Entendendo as novas funcionalidades da não tão nova versão 5](https://medium.com/mobicareofficial/junit-5-o-novo-que-n%C3%A3o-%C3%A9-novo-entendendo-as-novas-funcionalidades-da-n%C3%A3o-t%C3%A3o-nova-vers%C3%A3o-5-do-ebd967b71b0d)_.
