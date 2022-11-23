@@ -12,7 +12,7 @@ Também é possível, através da gravação de comandos, simplesmente clicar no
 
 _Fonte: [Selenium IDE](https://www.selenium.dev/pt-br/documentation/legacy/selenium_ide/)_.
 
-## JUNIT 5
+## JUnit 5
 
 Utilizado dentro da IDE Eclipse, os Testes Unitários foram desenvolvidos através deste recurso. O JUnit é um framework open-source, onde o JUnit 5 é uma nova "versão" deste framework de testes para aplicações Java, usado por praticamente todas as aplicações, ao menos aquelas em que a intenção seja a implantação em produção com o mínimo de segurança e resiliência. O JUnit 5, conhecido também JUnit Jupiter teve sua primeira versão estável lançada em 2017.
 
@@ -20,6 +20,8 @@ Esse framework facilita a criação e manutenção do código para a automação
 
 O teste de unidade testa o menor dos componentes de um sistema de maneira isolada. Cada uma dessas unidades define um conjunto de estímulos (chamada de métodos), e de dados de entrada e saída associados a cada estímulo
 
-_Fonte: [JUNIT 5 Tutorial](https://comoprogramarjava.com.br/frameworks/junit/junit-5-tutorial/#:~:text=JUnit%205%20%C3%A9%20a%20estrutura,%2C%20principalmente%2C%20em%20express%C3%B5es%20lambda%20.)_.
+_Fonte: [JUnit 5 Tutorial](https://comoprogramarjava.com.br/frameworks/junit/junit-5-tutorial/#:~:text=JUnit%205%20%C3%A9%20a%20estrutura,%2C%20principalmente%2C%20em%20express%C3%B5es%20lambda%20.)_.
 
-_Fonte: [JUNIT 5: o novo que não é novo - Entendendo as novas funcionalidades da não tão nova versão 5](https://medium.com/mobicareofficial/junit-5-o-novo-que-n%C3%A3o-%C3%A9-novo-entendendo-as-novas-funcionalidades-da-n%C3%A3o-t%C3%A3o-nova-vers%C3%A3o-5-do-ebd967b71b0d)_.
+_Fonte: [JUnit 5: o novo que não é novo - Entendendo as novas funcionalidades da não tão nova versão 5](https://medium.com/mobicareofficial/junit-5-o-novo-que-n%C3%A3o-%C3%A9-novo-entendendo-as-novas-funcionalidades-da-n%C3%A3o-t%C3%A3o-nova-vers%C3%A3o-5-do-ebd967b71b0d)_.
+
+_Fonte: [JUnit](https://pt.wikipedia.org/wiki/JUnit)_.
