@@ -14,7 +14,11 @@ _Fonte: [Selenium IDE](https://www.selenium.dev/pt-br/documentation/legacy/selen
 
 ## JUNIT 5
 
-Utilizado dentro da IDE Eclipse, os Testes Unitários foram desenvolvidos através deste Framework. O JUnit 5 é uma nova "versão" do framework de testes para aplicações Java, usado por praticamente todas as aplicações, ao menos aquelas em que a intenção seja a implantação em produção com o mínimo de segurança e resiliência. O JUnit 5, conhecido também JUnit Jupiter teve sua primeira versão estável lançada em 2017.
+Utilizado dentro da IDE Eclipse, os Testes Unitários foram desenvolvidos através deste Framework. O JUnit é um framework open-source, onde o JUnit 5 é uma nova "versão" do framework de testes para aplicações Java, usado por praticamente todas as aplicações, ao menos aquelas em que a intenção seja a implantação em produção com o mínimo de segurança e resiliência. O JUnit 5, conhecido também JUnit Jupiter teve sua primeira versão estável lançada em 2017.
+
+Esse framework facilita a criação e manutenção do código para a automação de testes com apresentação dos resultados. Com ele, pode ser verificado se cada método de uma classe funciona da forma esperada, exibindo possíveis erros ou falhas podendo ser utilizado tanto para a execução de baterias de testes como para extensão.
+
+O teste de unidade testa o menor dos componentes de um sistema de maneira isolada. Cada uma dessas unidades define um conjunto de estímulos (chamada de métodos), e de dados de entrada e saída associados a cada estímulo
 
 _Fonte: [JUNIT 5 Tutorial](https://comoprogramarjava.com.br/frameworks/junit/junit-5-tutorial/#:~:text=JUnit%205%20%C3%A9%20a%20estrutura,%2C%20principalmente%2C%20em%20express%C3%B5es%20lambda%20.)_.
 
