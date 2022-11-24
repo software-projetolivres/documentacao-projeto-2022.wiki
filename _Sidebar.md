@@ -32,7 +32,7 @@
         - #### [Requisitos Não Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
         - #### [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
 
-- ## **[Gerenciamento de Qualidade (Quality Assurance)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
+- ## **[Gerenciamento de Qualidade (Quality Assurance)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-de-Qualidade-(Quality-Assurance))**
     - ### **[Plano de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Plano-de-Testes)**
         - #### **[Template de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Template-de-Teste)**
         - #### **[Funcionalidades](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Funcionalidades)**
