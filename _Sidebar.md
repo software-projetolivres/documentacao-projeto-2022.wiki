@@ -34,6 +34,7 @@
 
 - ## **[Gerenciamento de Qualidade (Quality Assurance)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes)**
     - ### **[Plano de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Plano-de-Testes)**
+        - #### **[Template de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Template-de-Teste)**
         - #### **[Funcionalidades](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Funcionalidades)**
     - ### **[Tipos de Testes](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Tipos-de-Testes)**
         - #### **[Testes Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Funcionais)**
