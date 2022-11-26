@@ -2,6 +2,8 @@ Esta página contém informações referente as instruções e descrições dos 
 
 ## A Equipe
 
+Para o andamento do projeto, visando uma maior garantia da qualidade, foi adotada a Metodologia Ágil Scrum para o gerenciamento do projeto. Deste modo, a divisão dos papéis para realização das atividades encontram-se adaptadas abaixo:
+
 <table>
 	<thead>
 	<tr>
