@@ -1,6 +1,6 @@
 ## Sprints de Teste
 
-Como forma de gerenciar o projeto, através do uso da Metodologia Ágil Scrum, foram definidas Sprints de 10 dias úteis, e o início da realização dos testes ocorreu a partir da Sprint Nº S2 (a Sprint nº 1 foi utilizada para criação de documentação e outros tópicos necessários para o desenvolvimento).
+Através do uso da Metodologia Ágil Scrum, conforme descrito no tópico [Gerenciamento de Qualidade (Quality Assurance)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-de-Qualidade-(Quality-Assurance)), foram definidas Sprints de 10 dias úteis, e o início da realização dos testes ocorreu a partir da Sprint Nº S2 (a Sprint nº 1 foi utilizada para criação de documentação e outros tópicos necessários para o desenvolvimento).
 
 As Sprints, juntamente com todo o gerenciamento do projeto, foram realizadas através da plataforma [Bitrix24](https://www.bitrix24.com.br/tools/?gclid=EAIaIQobChMIlaj3k4TD-wIVAc6RCh32HQJTEAAYAiAAEgJyYvD_BwE). O cronograma das Sprints seguem-se abaixo:
 
@@ -50,9 +50,13 @@ As Sprints, juntamente com todo o gerenciamento do projeto, foram realizadas atr
 	</tr>
 </table>
 
+A apresentação do quadro kanban com as tarefas distribuídas nas Sprints encontra-se abaixo:
+
+![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Bitrix.png)
+
 ## Marcos de Teste
 
-Para apoio na verificação da garantia de qualidade durante o desenvolvimento do projeto, foi definido no escopo formal do projeto alguns marcos de teste. Estes marcos estão compreendidos dentro das Sprints, que podem ser acessadas através deste [link](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Sprints-de-Teste).
+Para apoio na verificação da garantia de qualidade durante o desenvolvimento do projeto, foi definido no escopo formal do projeto alguns marcos de teste. Estes marcos estão compreendidos dentro das Sprints.
 
 A tabela comportando os marcos estão descritas abaixo:
 
