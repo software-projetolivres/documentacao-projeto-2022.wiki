@@ -42,4 +42,4 @@
         - #### **[Testes Widget](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Testes-Widget)**
     - ### **[Marcos de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Marcos-de-Teste)**
     - ### **[Ferramentas/Recursos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Ferramentas-Recursos)**
-    - ### **[Sprints de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Sprints-e-Marcos-de-Teste)**
+    - ### **[Sprints e Marcos de Teste](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Sprints-e-Marcos-de-Teste)**
