@@ -1,1 +1,30 @@
 Esta página contém informações referente as instruções e descrições dos tipos e cenários de testes a serem realizados para a segunda etapa da implementação do projeto Livres. Esta etapa consiste na criação de uma aplicação mobile, visando o uso do ecobiker, na seleção, geração e entregas dos pedidos.
+
+## A Equipe
+
+<table>
+	<thead>
+	<tr>
+		<th><b>Papel</b></th>
+		<th><b>Integrante(s)</b></th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td>Product Owner (PO) </td>
+		<td>Felipe Rocha</td>
+	</tr>
+	<tr>
+		<td>Scrum Master</td>
+		<td>Felipe Rocha / Gabrielle Sperandeo</td>
+	</tr>
+	<tr>
+		<td>Desenvolvedor</td>
+		<td>Gabrielle Sperandeo</td>
+	</tr>
+	<tr>
+		<td>Tester (QA)</td>
+		<td>Felipe May / Gabriel Tellaroli / Geovanna Névola</td>
+	</tr>
+	
+</table>
