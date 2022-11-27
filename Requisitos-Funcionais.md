@@ -2,6 +2,8 @@
 
 Eles dizem respeito às funções e informações que o software deve possuir, ou seja, ao seu comportamento: a como ele deve reagir a entradas específicas, como ele irá se portar em determinadas situações, e até mesmo declarar o que o sistema não deve fazer. _Fonte: [Requisitos de Software: Funcionais e Não-Funcionais](https://softdesign.com.br/blog/requisitos-de-software-funcionais-e-nao-funcionais#:~:text=Requisitos%20Funcionais,o%20sistema%20n%C3%A3o%20deve%20fazer.)_.
 
+Abaixo, seguem-se os requisitos funcionais conforme proposto para a Parte I do desenvolvimento do projeto Livres (referente ao 1º semestre do ano de 2022).
+
 # Requisitos Funcionais do Projeto
 
 **Obs.**: atente-se aos Termos e Abreviações conforme documentado na página **[Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)**.
