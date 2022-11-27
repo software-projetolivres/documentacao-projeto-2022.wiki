@@ -4,7 +4,7 @@ Esse tipo de teste reflete a ótica do usuário, o _stakeholder_ interessado em 
 
 _Fonte: [Testes Funcionais do Software](https://www.devmedia.com.br/testes-funcionais-de-software/23565)_.
 
-Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação encontram-se na pasta "Testes Funcionais". Estes estão divididos em dois arquivos conforme abaixo:
+Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação encontram-se na pasta [Testes Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/tree/main/Testes%20Funcionais). Estes estão divididos em dois arquivos conforme abaixo:
 
 * **TesteParte1.side**: este arquive _.side_ engloba 6 (seis) testes, sendo eles:
 
