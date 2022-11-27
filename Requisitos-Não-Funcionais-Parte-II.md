@@ -15,18 +15,20 @@ Abaixo, seguem-se os requisitos não funcionais conforme proposto para a Parte I
 
 - **[RNF002]** A interface do sistema deve ser de forma simples e intuitiva, para que o usuário navegue com facilidade pelo site. _(Importante)_
 
-- **[RNF003]** O sistema deve ser desenvolvido em plataforma WEB. _(Essencial)_
+- **[RNF003]** O sistema deve ser desenvolvido em plataforma mobile. _(Essencial)_
 
-- **[RNF004]** Antes de finalizar a entrega, o sistema deve solicitar ao ecobiker que confirme a realização da entrega. _(Desejável)_
+- **[RNF004]** AO sistema deve ser multiplataforma (portável). _(Importante)_
 
-- **[RNF005]** O status do usuário pode ser dividido entre ecobikers, administrador, cliente membro, cliente não membro. _(Desejável)_
+- **[RNF005]** Antes de finalizar a entrega, o sistema deve solicitar ao ecobiker que confirme a realização da entrega. _(Desejável)_
 
-- **[RNF006]** O sistema deve ter carregamento dos dados rapidamente e ocupar pouco espaço. _(Importante)_
+- **[RNF006]** O status do usuário pode ser dividido entre ecobikers, administrador, cliente membro, cliente não membro. _(Desejável)_
 
-- **[RNF007]** A interface deverá ser responsiva. _(Importante)_
+- **[RNF007]** O sistema deve ter carregamento dos dados rapidamente e ocupar pouco espaço. _(Importante)_
 
-- **[RNF008]** A aplicação deverá estar implantada na plataforma Heroku. _(Essencial)_
+- **[RNF008]** A interface deverá ser responsiva, para a versão desktop. _(Importante)_
 
-- **[RNF009]** A persistência dos dados deverá ocorrer através do SGBD (Sistema Gerenciador de Banco de Dados) PostgreSQL. _(Essencial)_
+- **[RNF009]** A aplicação deverá estar implantada na plataforma Heroku. _(Essencial)_
 
-- **[RNF010]** O sistema, por motivos de LGPD e Segurança da Informação, deverá restringir as informações pessoais entre os ecobikers. _(Essencial)_
+- **[RNF010]** A persistência dos dados deverá ocorrer através do SGBD (Sistema Gerenciador de Banco de Dados) PostgreSQL. _(Essencial)_
+
+- **[RNF011]** O sistema, por motivos de LGPD e Segurança da Informação, deverá restringir as informações pessoais entre os ecobikers. _(Essencial)_
