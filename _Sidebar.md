@@ -28,8 +28,8 @@
 - ## **[Gerenciamento do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-do-Projeto)**
     - ### **[EAP: Estrutura Analítica do Projeto](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/EAP:-Estrutura-Anal%C3%ADtica-do-Projeto)**
     - ### **[Requisitos](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Escopo)**
-        - #### [Requisitos Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-Funcionais)
-        - #### [Requisitos Não Funcionais](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
+        - #### [Requisitos Funcionais (Parte I)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-Funcionais)
+        - #### [Requisitos Não Funcionais (Parte I)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Requisitos-N%C3%A3o-Funcionais)
         - #### [Termos e Abreviações](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Termos-e-Abrevia%C3%A7%C3%B5es)
 
 - ## **[Gerenciamento de Qualidade (Quality Assurance)](https://github.com/software-projetolivres/documenta-o-papyrus/wiki/Gerenciamento-de-Qualidade-(Quality-Assurance))**
