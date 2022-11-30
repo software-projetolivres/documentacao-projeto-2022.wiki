@@ -85,4 +85,6 @@ Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação 
            1. Se está sendo possível selecionar as entregas;
            2. Não deve ser permitido a inserção de mais de 9 entregas de uma vez.
 
-**Observação:** para execução de um arquivo de extensão _.side_, é necessário possuir o Selenium IDE como extensão no navegador. Com a extensão em execução, basta acessar a opção "Open an existing project" e selecionar o arquivo _.side_.
+**Observação 1:** para execução de um arquivo de extensão _.side_, é necessário possuir o Selenium IDE como extensão no navegador. Com a extensão em execução, basta acessar a opção "Open an existing project" e selecionar o arquivo _.side_.
+
+**Observação 2:** a execução dos testes funcionais foram realizados através do link de hospedagem da aplicação no Heroku. Deste modo, como um pré-requisito, deve ser alterado o link para o endpoint correto do Frontend.
