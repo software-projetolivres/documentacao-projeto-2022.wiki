@@ -6,5 +6,5 @@ Desta forma, esta aba contempla a documentação direcionada ao projeto em si, e
 
 O projeto encontra-se subdivido em duas etapas:
 
-* Parte I: contempla o desenvolvimento da aplicação Web;
-* Parte II: contempla o desenvolvimento da aplicação Mobile, juntamente com os testes Funcionais, Unitários e de Widget.
+* Parte I: contempla o desenvolvimento da aplicação Web, realizado durante o 1º semestre do ano de 2022;
+* Parte II: contempla o desenvolvimento da aplicação Mobile, juntamente com os testes Funcionais, Unitários e de Widget, realizado durante o 2º semestre do ano de 2022.
