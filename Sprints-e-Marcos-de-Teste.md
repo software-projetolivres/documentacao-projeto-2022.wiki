@@ -50,7 +50,7 @@ As Sprints, juntamente com todo o gerenciamento do projeto, foram realizadas atr
 	</tr>
 </table>
 
-A apresentação do quadro kanban com as tarefas distribuídas nas Sprints encontra-se abaixo:
+A apresentação do quadro com as tarefas distribuídas nas Sprints encontra-se abaixo:
 
 ![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Bitrix.png)
 
