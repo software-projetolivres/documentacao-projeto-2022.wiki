@@ -4,8 +4,6 @@ Esta página contém informações referente as instruções e descrições dos 
 
 Para o andamento do projeto, visando uma maior garantia da qualidade, foi adotada a Metodologia Ágil Scrum para o gerenciamento do projeto.
 
-Todo o projeto foi gerenciado através da plataforma [Bitrix24](https://www.bitrix24.com.br/tools/?gclid=EAIaIQobChMIlaj3k4TD-wIVAc6RCh32HQJTEAAYAiAAEgJyYvD_BwE).
-
 Deste modo, a divisão dos papéis para realização das atividades encontram-se adaptadas abaixo:
 
 <table>
@@ -34,3 +32,19 @@ Deste modo, a divisão dos papéis para realização das atividades encontram-se
 	</tr>
 	
 </table>
+
+## O Projeto
+
+Todo o projeto foi gerenciado através da plataforma [Bitrix24](https://www.bitrix24.com.br/tools/?gclid=EAIaIQobChMIlaj3k4TD-wIVAc6RCh32HQJTEAAYAiAAEgJyYvD_BwE).
+
+Abaixo, a visualização das tarefas através do Diagrama de Gantt:
+
+![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Bitrix.png)
+
+Através da visualização do Kanban Board:
+
+![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Bitrix.png)
+
+Visualização de uma tarefa:
+
+![](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/Bitrix.png)
