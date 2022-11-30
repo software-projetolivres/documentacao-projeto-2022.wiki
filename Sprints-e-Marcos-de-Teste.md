@@ -77,10 +77,6 @@ A tabela comportando os marcos estão descritas abaixo:
 		<td>Sprint 5 <i>(24/10/2022 - 04/11/2022)</i></td>
 	</tr>
 	<tr>
-		<td>Revisão Testes Unitários</td>
-		<td>Sprint 5 <i>(24/10/2022 - 04/11/2022)</i></td>
-	</tr>
-	<tr>
 		<td>Revisão Especificação do Projeto</td>
 		<td>Sprint 5 <i>(24/10/2022 - 04/11/2022)</i></td>
 	</tr>
@@ -91,6 +87,10 @@ A tabela comportando os marcos estão descritas abaixo:
 	<tr>
 		<td>Revisão de Testes Funcionais, Unitários e Widget</td>
 		<td>Sprint 6 <i>(07/11/2022 - 18/11/2022)</i></td>
+	</tr>
+	<tr>
+		<td>Revisão Testes Unitários</td>
+		<td>Sprint 7 <i>(24/10/2022 - 04/11/2022)</i></td>
 	</tr>
 	<tr>
 		<td>Revisão do produto final (Aplicação mobile) conforme Especificação do Projeto</td>
