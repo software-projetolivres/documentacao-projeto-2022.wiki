@@ -9,6 +9,6 @@ A rede funciona em Santos e também em Campinas, no interior do estado de São P
 Neste repositório encontra-se toda a documentação da aplicação desenvolvida para a gestão de entrega dos ecobikers.
 
 Os demais repositórios contendo os respectivos código-fonte da aplicação estão relacionados abaixo:
-* [Repositório Frontend](https://github.com/software-projetolivres/ProjetoLivres-frontend-entregas)
-* [Repositório Backend](https://github.com/software-projetolivres/ProjetoLivres-backend-entregas)
-* [Repositório Mobile](https://github.com/software-projetolivres/ProjetoLivres-Mobile-entregas)
+* [Repositório Frontend](https://github.com/software-projetolivres/ProjetoLivres-frontend-entregas);
+* [Repositório Backend](https://github.com/software-projetolivres/ProjetoLivres-backend-entregas);
+* [Repositório Mobile](https://github.com/software-projetolivres/ProjetoLivres-Mobile-entregas).
