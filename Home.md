@@ -1,6 +1,6 @@
 # Bem vindo ao Projeto Livres!
 
-![Logo_Livres](https://github.com/software-projetolivres/documenta-o-papyrus/blob/main/Imagens/logo_livres_quadrado.jpg)
+![Logo_Livres](https://github.com/software-projetolivres/documentacao-projeto-2022/blob/main/Imagens/logo_livres_quadrado.jpg)
 
 Conforme descrição do site oficial **[Livres Baixada Santista](https://livresbs.com.br/)**, o Livres é uma rede que organiza grupos de produtores, consumidores, feiras e lojas que funcionam em sistema de permutas de prestação de serviços, créditos solidários, transações monetárias, entre outros.
 
