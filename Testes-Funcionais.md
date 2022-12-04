@@ -91,9 +91,9 @@ Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação 
 
 **Observação 3**: devido a parametrizações de datas e de IDs para obtenção das devidas entregas, para executar os Testes Funcionais do arquivo "TesteParte2.side", é necessário efetuar as seguintes alterações nos testes abaixo:
 
-* Gerar Rotas: Alterar a data da entrega, e o ID das entregas selecionadas;
-* Listagem de Entregas: Alterar a data da entrega, e o ID das entregas selecionadas;
-* Listagem de Entregas Invalidas - Sem Entrega: Alterar a data da entrega;
-* Marcar Pedido Como Entregue: Alterar a data da entrega, e o ID das entregas selecionadas;
-* Resignar Entrega: Alterar a data da entrega, e o ID das entregas selecionadas;
-* Seleção de Entregas: Alterar a data da entrega, e o ID das entregas selecionadas.
+* <b>Gerar Rotas</b>: Alterar a data da entrega, e o ID das entregas selecionadas;
+* <b>Listagem de Entregas</b>: Alterar a data da entrega, e o ID das entregas selecionadas;
+* <b>Listagem de Entregas Invalidas - Sem Entrega</b>: Alterar a data da entrega;
+* <b>Marcar Pedido Como Entregue</b>: Alterar a data da entrega, e o ID das entregas selecionadas;
+* <b>Resignar Entrega</b>: Alterar a data da entrega, e o ID das entregas selecionadas;
+* <b>Seleção de Entregas</b>: Alterar a data da entrega, e o ID das entregas selecionadas.
