@@ -88,3 +88,12 @@ Referente ao desenvolvimento deste projeto, os testes funcionais da aplicação 
 **Observação 1:** para execução de um arquivo de extensão _.side_, é necessário possuir o Selenium IDE como extensão no navegador. Com a extensão em execução, basta acessar a opção "Open an existing project" e selecionar o arquivo _.side_.
 
 **Observação 2:** a execução dos testes funcionais foram realizados através do link de hospedagem da aplicação no Heroku. Deste modo, como um pré-requisito, deve ser alterado o link para o endpoint correto do Frontend. Esta alteração deve-se ao fato de, encerrado este projeto, a aplicação não mais se encontrará no Heroku.
+
+**Observação 3**: devido a parametrizações de datas e de IDs para obtenção das devidas entregas, para executar os Testes Funcionais do arquivo "TesteParte2.side", é necessário efetuar as seguintes alterações nos testes abaixo:
+
+* Gerar Rotas: Alterar a data da entrega, e o ID das entregas selecionadas;
+* Listagem de Entregas: Alterar a data da entrega, e o ID das entregas selecionadas;
+* Listagem de Entregas Invalidas - Sem Entrega: Alterar a data da entrega;
+* Marcar Pedido Como Entregue: Alterar a data da entrega, e o ID das entregas selecionadas;
+* Resignar Entrega: Alterar a data da entrega, e o ID das entregas selecionadas;
+* Seleção de Entregas: Alterar a data da entrega, e o ID das entregas selecionadas.
