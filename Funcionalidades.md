@@ -1,4 +1,4 @@
-Os testes serão realizados a partir das funcionalidades mais críticas, as quais estão listadas abaixo:
+Os testes foram realizados a partir das funcionalidades mais críticas, as quais estão listadas abaixo:
 * Cadastro;
 * Login;
 * Listagem das entregas;
